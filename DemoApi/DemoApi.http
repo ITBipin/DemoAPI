@@ -1,0 +1,24 @@
+@host = http://localhost:5003
+@apiKey = dev-local-key
+
+###
+GET {{host}}/health
+
+###
+GET {{host}}/environment
+X-Api-Key: {{apiKey}}
+
+###
+GET {{host}}/auth/config
+X-Api-Key: {{apiKey}}
+
+###
+GET {{host}}/weatherforecast
+X-Api-Key: {{apiKey}}
+
+###
+GET {{host}}/weatherforecast?days=50
+X-Api-Key: {{apiKey}}
+
+###
+GET {{host}}/weatherforecast
